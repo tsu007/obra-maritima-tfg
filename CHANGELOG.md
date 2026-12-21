@@ -1,0 +1,26 @@
+# Cambios
+
+## 1.1 (2026-12-21)
+
+### Correcciones técnicas
+- Serie ROM: la lista anterior asignaba títulos erróneos (p. ej. «ROM 1.0 oleaje», «ROM 2.0 climatología», «ROM 4.0 obras de abrigo»). Sustituida por códigos comprobados en el listado de Puertos del Estado: ROM 0.0-01, 1.0-09, 1.1-18 y 3.1-99.
+- EHE-08: derogada por el Código Estructural (RD 470/2021) desde el 10-11-2021. Ya no se presenta como posiblemente vigente.
+- Terminología: «oscillating», «pantalán», turbina Wells «autorrectificadora» (no «autoenderezable»), francobordo de la obra frente al de la embarcación, rebase como fenómeno y caudal q, H_1/3 frente a H_m0, cero del puerto y NMMA.
+- Presupuesto: secuencia PEM → presupuesto base de licitación → PCA.
+- «IEDMT» no identificado: retirado de las fuentes prioritarias y añadido como cuestión pendiente.
+
+### Contenido nuevo
+- Metodología: relación periodo de retorno – vida útil – probabilidad (ROM 0.0-01), dispersión lineal, Hudson y van der Meer con sus límites, EurOtop 2018, dique vertical o de cajones (Goda–Takahashi), recurso undimotriz frente a oleaje extremo, IEC TS 62600.
+- Titularidad del puerto (estatal o autonómica) como cuestión previa.
+- Flujo de preparación de la defensa (el modo existía sin flujo).
+- Referencias ya localizadas R001–R007.
+- Regla: sin consejos prácticos sin fuente.
+- `scripts/tfg.py`: init, marcadores, referencias y calc (dispersión, Hudson, riesgo), con pruebas.
+
+### Estructura
+- El estado del proyecto pasa de `project/` (dentro de la skill, se perdía al actualizarla) a `estado_tfg/` en la carpeta del TFG.
+- Los datos confirmados del proyecto se mantienen solo en `SKILL.md`.
+- Retirada la sección «Skills relacionadas», que citaba skills no instaladas.
+
+## 1.0
+- Versión inicial.
