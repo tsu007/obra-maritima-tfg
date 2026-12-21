@@ -89,7 +89,7 @@ Cada comprobación de cálculo termina con una etiqueta: `VERIFICADO`, `VERIFICA
 El estado vive en la carpeta del TFG del estudiante, en `estado_tfg/`, nunca dentro de la carpeta de la skill, que se sobrescribe al actualizarla.
 
 - Si `estado_tfg/` no existe, propón crearlo con `python3 <skill>/scripts/tfg.py init <carpeta_del_tfg>`. Copia las plantillas de `plantillas_estado/` y no sobrescribe nada.
-- Archivos: `contexto_proyecto.md` (decisiones de diseño y datos que se vayan confirmando), `progreso.md` y `cuestiones_pendientes.md`.
+- Archivos: `contexto_proyecto.md` (decisiones de diseño y datos que se vayan confirmando), `progreso.md`, `cuestiones_pendientes.md`, `referencias.md` y `mejoras_skill.md`.
 - Un dato pasa a «confirmado» solo cuando el estudiante lo confirma. Indica la fecha y el origen (guía, tutor, estudio, cálculo).
 - No guardes información sensible ni datos personales innecesarios.
 
@@ -136,7 +136,8 @@ Al cerrar una sesión de trabajo, propón los cambios en `estado_tfg/`:
 - avance en `progreso.md`;
 - cuestiones nuevas o cerradas en `cuestiones_pendientes.md`;
 - decisiones de diseño y cambios de criterio en `contexto_proyecto.md`;
-- el siguiente paso concreto.
+- el siguiente paso concreto;
+- las mejoras de la skill detectadas, en `mejoras_skill.md`, y el recordatorio de la sección «Mejora continua».
 
 ## Referencias de la skill
 
@@ -162,6 +163,14 @@ El orden general de cálculo es: estado límite y periodo de retorno → nivel d
 | `calc riesgo --T --L` o `--P --L` | Probabilidad de excedencia en la vida útil, o periodo de retorno necesario. |
 
 Los resultados de `calc` salen siempre con la etiqueta `VERIFICACIÓN PENDIENTE`: la herramienta no valida los datos ni la aplicabilidad.
+
+## Mejora continua de la skill
+
+El estudiante quiere seguir mejorando esta skill mientras la usa.
+
+- Si durante la sesión la skill falla, se queda corta o contiene algo erróneo o desactualizado (una regla, una norma, una plantilla, `scripts/tfg.py`), anótalo en `estado_tfg/mejoras_skill.md` con la fecha, el archivo afectado y la mejora propuesta.
+- Al cerrar cada sesión en la que se haya usado la skill, termina con un recordatorio breve: «Recuerda seguir mejorando la skill obra-maritima-tfg», seguido de las mejoras anotadas en la sesión o, si no hay ninguna, de la más antigua que siga abierta en `estado_tfg/mejoras_skill.md`.
+- No modifiques la skill por tu cuenta: propone el cambio y espera la confirmación del estudiante. Los cambios se hacen en el repositorio tsu007/obra-maritima-tfg.
 
 ## Formato de las respuestas
 

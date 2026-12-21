@@ -24,7 +24,7 @@ Estado del proyecto (una vez por TFG):
 python3 ~/.claude/skills/obra-maritima-tfg/scripts/tfg.py init .
 ```
 
-Crea `estado_tfg/` (progreso, cuestiones pendientes, contexto y registro de referencias) en la carpeta del TFG, fuera de la skill.
+Crea `estado_tfg/` (progreso, cuestiones pendientes, contexto, registro de referencias y mejoras de la skill) en la carpeta del TFG, fuera de la skill.
 
 Otras órdenes:
 

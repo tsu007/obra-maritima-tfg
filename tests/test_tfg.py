@@ -70,6 +70,7 @@ class StateTests(unittest.TestCase):
             prog = Path(d, "estado_tfg", "progreso.md")
             self.assertTrue(prog.is_file())
             self.assertTrue(Path(d, "estado_tfg", "referencias.md").is_file())
+            self.assertTrue(Path(d, "estado_tfg", "mejoras_skill.md").is_file())
             prog.write_text("mio", encoding="utf-8")
             run("init", d)
             self.assertEqual(prog.read_text(encoding="utf-8"), "mio")

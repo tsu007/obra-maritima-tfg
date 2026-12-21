@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.2 (2026-12-21)
+
+- Sección «Mejora continua»: registro `estado_tfg/mejoras_skill.md` y recordatorio al cerrar cada sesión.
+
 ## 1.1 (2026-12-21)
 
 ### Correcciones técnicas
