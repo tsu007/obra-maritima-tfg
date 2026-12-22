@@ -27,7 +27,7 @@ Esta lista es la única fuente de los datos confirmados. Los datos que falten es
 ## Jerarquía de instrucciones
 
 1. Instrucciones expresas del estudiante en la sesión actual.
-2. Guía oficial del TFG de la UGR o de la ETSICCP, cuando se aporte.
+2. Guía de redacción de proyectos de la ETSICCP (1.ª edición), resumida en `references/estructura_tfg.md`, y cualquier otra norma oficial de la UGR que se aporte.
 3. Indicaciones de los tutores.
 4. Esta skill y sus archivos de referencia.
 5. Convenciones generales de redacción académica.
@@ -150,7 +150,7 @@ Al cerrar una sesión de trabajo, propón los cambios en `estado_tfg/`:
 
 ## Referencias de la skill
 
-- `references/estructura_tfg.md`: estructura del documento y de los documentos complementarios.
+- `references/estructura_tfg.md`: estructura en cuatro documentos (memoria y anejos, planos, pliego y presupuestos) según la guía de la ETSICCP, con un índice adaptado a puertos.
 - `references/normativa_tecnica.md`: marco normativo y registro de vigencia.
 - `references/metodologia_calculo.md`: orden de cálculo y formulaciones habituales con sus límites.
 - `references/terminologia_maritima.md`: vocabulario y unidades.

@@ -2,170 +2,146 @@
 
 ## Criterio de aplicación
 
-Esta estructura es una plantilla de trabajo. La guía oficial de la UGR y las indicaciones de los tutores prevalecen. Si no se dispone de la guía, no afirmes que la estructura es obligatoria.
+El TFG es un proyecto constructivo. Sigue la «Guía para la redacción de proyectos de construcción de ingeniería civil», elaborada para los TFG y TFM de la ETSICCP de Granada (1.ª edición; PDF fechado en marzo de 2023), aportada por el estudiante. Los números de página se refieren a esa edición. `[PENDIENTE: comprobar si hay una edición posterior]`
 
-## Documento principal
+- La guía no incluye un índice tipo para puertos. El índice de este archivo es una **adaptación propuesta** a partir del índice «Encauzamientos» (p. 39-40). No la presentes como índice oficial. `[PENDIENTE: aprobación del índice por los tutores]`
+- El índice de anejos puede acordarse con el tutor o la tutora, siempre que incluya los anejos informativos, de cálculo y administrativos necesarios para justificar el proyecto (p. 7).
+- Un anejo que no se aplique o no se desarrolle se mantiene en el índice con la indicación «No procede» y, en su caso, la causa (p. 7).
+- Las indicaciones de los tutores prevalecen sobre la adaptación.
+- La guía es orientativa y no exhaustiva. No fija la extensión, la obligación de resumen o abstract, el estilo de citación ni el formato de la defensa. Trátalos como pendientes.
 
-### Portada
+## Formato (p. 42-44)
 
-Debe incluir, como mínimo:
+- Un único archivo PDF con textos y planos. Textos en A4 a una columna o en A3 a dos columnas.
+- Portada: titulación, título completo tal como se asignó, autor/a, tutor/a, fecha y presupuesto. Se recomienda una imagen del proyecto.
+- Índice general tras la portada e índice propio al inicio de cada documento.
+- Formato uniforme en todos los documentos, con tipos de letra formales. Se recomiendan márgenes simétricos.
+- Encabezado y pie recomendados: título del proyecto, nombre del documento y número de página.
+- Figuras y tablas con su fuente y citadas en el texto.
+- Los planos informativos (geológicos, cuencas, etc.) van en su anejo, no en el Documento nº 2.
+- Cajetín: autor/a, tutor/a, título, fecha de la convocatoria, número y título del plano, hoja X de Y, escala numérica y gráfica, anagramas de la UGR y de la ETSICCP.
+- Todas las plantas llevan norte geográfico o cuadrícula UTM rotulada.
+- Las mediciones deben poder deducirse por completo de los planos.
 
-- universidad y escuela;
-- título del TFG;
-- autor;
-- tutores;
-- titulación;
-- curso académico;
-- lugar y fecha.
+## Documento nº 1. Memoria y anejos
 
-Comprueba el modelo oficial de portada antes de modificar logotipos, tipografía o márgenes.
+### Memoria descriptiva (MEM, p. 45-46)
 
-### Resumen
+1. Introducción (antecedentes, datos previos).
+2. Objeto del proyecto.
+3. Situación actual.
+4. Justificación de la solución adoptada.
+5. Descripción de la solución proyectada: características principales, entorno y terreno, resumen de los anejos, justificación de precios, plan de obra, control de calidad y presupuestos.
+6. Declaración de obra completa (art. 13 de la LCSP, según la guía).
+7. Índice de los documentos del proyecto.
+8. Conclusión, fecha y firma.
 
-Extensión: la que fije la guía oficial. `[PENDIENTE: extensión del resumen según la guía]` Debe contener:
+La memoria resume y remite a los anejos. No contiene cálculos que no estén en ellos.
 
-- problema y contexto;
-- objetivo;
-- metodología;
-- resultados principales;
-- conclusión;
-- aportación del trabajo.
+### Anejos a la memoria
 
-No incluyas referencias, tablas ni figuras en el resumen, salvo que la guía lo permita.
+Origen: *Guía* = anejo de la guía sin cambios; *Adaptado* = anejo de la guía con contenido marítimo; *Nuevo* = no existe en la guía. El código es el de la ficha de la guía.
 
-### Abstract
+| Nº | Anejo | Origen | Código |
+|---|---|---|---|
+| 1 | Antecedentes | Guía | AC01 |
+| 2 | Reportaje fotográfico | Guía | AC03 |
+| 3 | Cartografía, topografía y batimetría | Adaptado | AT01 |
+| 4 | Geología y geotecnia | Guía | AG04 |
+| 5 | Efectos sísmicos | Guía | AE01 |
+| 6 | Climatología e hidrología | Guía | AB01 |
+| 7 | Clima marítimo, niveles del mar y propagación del oleaje | Nuevo | – |
+| 8 | Planeamiento y titularidad del puerto | Adaptado | AU01 |
+| 9 | Estudio de demanda y flota de proyecto | Adaptado | AC17 |
+| 10 | Estudio de alternativas y justificación del diseño | Guía | AC04 |
+| 11 | Configuración en planta, accesos náuticos y agitación interior | Nuevo | – |
+| 12 | Dimensionamiento de las obras de abrigo | Nuevo | – |
+| 13 | Dispositivos OWC: recurso, dimensionamiento y producción energética | Nuevo (esquema de AL06) | – |
+| 14 | Obras de atraque y amarre | Nuevo | – |
+| 15 | Dragados, rellenos y movimiento de tierras | Adaptado | AV03 |
+| 16 | Cálculos estructurales | Guía | AE02 |
+| 17 | Cálculos eléctricos e instalaciones del puerto | Adaptado | AL04 |
+| 18 | Urbanización, obras complementarias y accesos | Guía | AV10 |
+| 19 | Replanteo | Guía | AT02 |
+| 20 | Reposición de servidumbres y servicios afectados | Guía | AC06 |
+| 21 | Anejo ambiental, con dinámica litoral | Adaptado | AB02 |
+| 22 | Coordinación con otros organismos y servicios | Guía | AC07 |
+| 23 | Expropiaciones e indemnizaciones | Guía | AC08 |
+| 24 | Estudio de explotación y mantenimiento | Adaptado | AS09 |
+| 25 | Plan de obra | Guía | AC09 |
+| 26 | Clasificación del contratista | Guía | AC10 |
+| 27 | Justificación de precios | Guía | AC11 |
+| 28 | Presupuesto de inversión | Guía | AC12 |
+| 29 | Fórmula de revisión de precios | Guía | AC13 |
+| 30 | Control de calidad | Guía | AC14 |
+| 31 | Estudio de gestión de residuos de construcción y demolición | Guía | AC15 |
+| 32 | Estudio de seguridad y salud | Guía | AC16 |
 
-Traducción fiel del resumen, no una versión abreviada ni una introducción nueva. Revisa la terminología técnica en inglés y evita traducciones literales incorrectas.
+### Contenido propuesto de los anejos nuevos
 
-### Índice
+**Anejo 7.** Fuentes de datos; régimen medio y extremal; periodo de retorno; marea y niveles; propagación hasta la obra; oleaje de cálculo.
 
-Incluye índice general, índice de figuras y índice de tablas. Comprueba que la paginación coincide con el documento final.
+**Anejo 11.** Bocana, canal y dársenas; maniobra; distribución de atraques; agitación interior.
 
-### Introducción
+**Anejo 12.** Criterios de proyecto; tipología del dique; cota de coronación y rebase; manto o cajón; espaldón; pie y filtros; estabilidad global.
 
-Debe presentar:
+**Anejo 13.** Recurso undimotriz; ubicación e integración en el dique; geometría de la cámara; turbina; producción estimada; efecto de los OWC en el comportamiento del dique.
 
-- contexto general de la ingeniería marítima y portuaria;
-- problema o necesidad;
-- emplazamiento;
-- justificación del trabajo;
-- estructura del documento.
+**Anejo 14.** Pantalanes, muelles y elementos de amarre; acciones; dimensionamiento.
 
-No adelantes resultados detallados.
+### Precauciones al adaptar
 
-### Objetivos
+- La guía cita con frecuencia fuentes y legislación de Andalucía. El emplazamiento está en la Región de Murcia: busca la cartografía, el planeamiento y la normativa ambiental equivalentes y comprueba su vigencia.
+- El estudio de alternativas (AC04) exige variables con criterios objetivos, valoración económica y análisis multicriterio (p. 55).
+- El anejo de cálculos estructurales (AE02, p. 73-74) incluye bases de cálculo, normativa, programas y versión, materiales, acciones, modelo, ELU y ELS.
+- En geotecnia, la guía remite a la ROM 0.5-05. Comprueba su edición y vigencia antes de citarla.
 
-Distingue objetivo general y objetivos específicos. Los objetivos deben ser verificables y coherentes con las conclusiones.
+## Documento nº 2. Planos
 
-### Antecedentes y estado del arte
+| Nº | Plano | Origen | Código |
+|---|---|---|---|
+| 1 | Índice | Guía | PC01 |
+| 2 | Situación y emplazamiento | Guía | PT01 |
+| 3 | Planta general. Situación actual y batimetría | Adaptado | PT02 |
+| 4 | Planta general de las obras proyectadas y replanteo | Guía | PC02 |
+| 5 | Obras de abrigo: planta, perfil longitudinal y secciones tipo | Nuevo | – |
+| 6 | Dispositivos OWC: geometría, armaduras y equipos | Nuevo | – |
+| 7 | Obras de atraque y amarre | Nuevo | – |
+| 8 | Dragados y rellenos | Adaptado | PV11 |
+| 9 | Estructuras | Guía | PE01 |
+| 10 | Instalaciones y conexión eléctrica | Adaptado | PL01 |
+| 11 | Urbanización, obras complementarias y accesos | Guía | PV12 |
+| 12 | Integración ambiental | Guía | PB01 |
+| 13 | Reposición de servidumbres y servicios afectados | Guía | PC04 |
 
-Incluye:
+Subdivide los planos cuando haga falta para alcanzar el nivel de definición requerido (p. 8).
 
-- evolución del puerto o de la zona;
-- estudios previos;
-- soluciones comparables;
-- tecnología OWC y experiencias relevantes;
-- lagunas o limitaciones que justifican el proyecto.
+## Documento nº 3. Pliego de prescripciones técnicas particulares (PPTP, p. 214-216)
 
-### Metodología
+1. Disposiciones generales.
+2. Descripción de las obras.
+3. Condiciones que deben reunir los materiales.
+4. Condiciones de ejecución de las obras.
+5. Criterios de medición y abono de las unidades de obra.
+6. Disposiciones complementarias.
 
-Describe el proceso seguido:
+La denominación de cada unidad de obra coincide con la del anejo de justificación de precios y la del presupuesto.
 
-- recopilación de datos;
-- caracterización del clima marítimo;
-- modelización y transformación del oleaje;
-- criterios de diseño;
-- herramientas de cálculo;
-- verificaciones;
-- limitaciones.
+## Documento nº 4. Presupuestos (PRES, p. 217-220)
 
-### Descripción de la obra marítima
+1. Mediciones: auxiliares y generales.
+2. Cuadros de precios nº 1 (en cifra y letra) y nº 2 (descompuestos).
+3. Presupuestos parciales.
+4. Presupuesto de ejecución material (PEM).
+5. Presupuesto de ejecución por contrata o presupuesto base de licitación: PEM, gastos generales (entre el 13 % y el 17 % del PEM según la guía), beneficio industrial (6 %) e IVA. Comprueba los porcentajes en la normativa vigente.
 
-Debe contener:
-
-- localización y entorno;
-- configuración portuaria;
-- diques y obras de abrigo;
-- accesos y dársenas;
-- dispositivos OWC;
-- conexión eléctrica o de servicios;
-- medidas ambientales y de sostenibilidad;
-- fases de construcción.
-
-### Cálculos y justificación técnica
-
-Organiza por estados límite y elementos:
-
-- clima marítimo de diseño;
-- transformación del oleaje;
-- nivel del mar y marea;
-- cota de coronación y rebase;
-- estabilidad del manto principal;
-- estabilidad del espaldón y del trasdós;
-- estabilidad estructural de cajones o cámaras;
-- cimentación y capacidad portante;
-- OWC: geometría, resonancia, turbina y eficiencia;
-- comprobaciones de servicio y de seguridad.
-
-### Análisis de alternativas
-
-Incluye cuando exista más de una solución viable. Compara con criterios explícitos:
-
-- funcionalidad;
-- seguridad;
-- coste;
-- plazo;
-- impacto ambiental;
-- mantenimiento;
-- integración paisajística;
-- producción energética.
-
-No presentes una alternativa como óptima sin matriz de valoración y justificación.
-
-### Presupuesto
-
-Debe ser coherente con mediciones, precios y planos. Distingue:
-
-- presupuesto de ejecución material (PEM);
-- gastos generales y beneficio industrial, en los porcentajes que fije la normativa de contratación aplicable (`[NORMATIVA PENDIENTE DE VERIFICACIÓN]`);
-- presupuesto base de licitación sin IVA;
-- IVA;
-- presupuesto base de licitación con IVA;
-- presupuesto para conocimiento de la Administración (añade, si procede, expropiaciones, servicios afectados y otros costes).
-
-Si la planificación y el presupuesto incluyen los OWC, separa la obra civil del equipo electromecánico.
-
-### Planificación
-
-Incluye fases, duraciones, precedencias, recursos y calendario. Comprueba la coherencia con el presupuesto y con las condiciones marítimas de ejecución.
-
-### Conclusiones
-
-Deben responder a los objetivos. No introduzcas resultados nuevos. Separa conclusiones técnicas, ambientales y económicas cuando proceda.
-
-### Bibliografía
-
-Incluye solo fuentes citadas. Aplica el estilo exigido por la UGR. Verifica cada referencia.
-
-## Documentos complementarios
-
-La inclusión de estos documentos depende del alcance del TFG:
-
-- anejos de cálculo;
-- planos;
-- pliego de prescripciones técnicas particulares;
-- mediciones y presupuesto;
-- estudio de seguridad y salud;
-- estudio de impacto ambiental;
-- plan de obra;
-- estudio de gestión de residuos;
-- documentación energética del sistema OWC.
+El presupuesto para conocimiento de la Administración va en el anejo de presupuesto de inversión (AC12). Separa la obra civil de los OWC de su equipo electromecánico.
 
 ## Comprobaciones de estructura
 
-- Cada capítulo tiene un propósito identificable.
-- Los objetivos aparecen antes de la metodología.
-- Los resultados se presentan antes de las conclusiones.
-- Las conclusiones responden a los objetivos.
-- Los anexos se citan en el cuerpo principal.
-- No hay capítulos vacíos ni duplicados.
+- Están los cuatro documentos y cada uno empieza con su índice.
+- Todos los anejos del índice existen o figuran como «No procede».
+- La memoria remite a cada anejo y sus cifras coinciden.
+- Planos, mediciones, pliego y presupuesto usan las mismas unidades de obra.
+- El presupuesto de la portada coincide con el Documento nº 4.
+- No hay documentos vacíos ni contenidos duplicados.

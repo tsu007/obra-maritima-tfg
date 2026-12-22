@@ -6,7 +6,7 @@
 
 ## Pasos
 
-1. Identifica el capítulo y el objetivo del apartado.
+1. Identifica el documento o anejo y el objetivo del apartado. Consulta `references/estructura_tfg.md`.
 2. Consulta el contexto y las cuestiones pendientes.
 3. Comprueba si existen datos suficientes.
 4. Propón un esquema breve antes de redactar, si el apartado es extenso.

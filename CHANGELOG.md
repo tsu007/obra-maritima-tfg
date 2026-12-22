@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.4 (2026-12-22)
+
+- Estructura del TFG rehecha según la guía de redacción de proyectos de la ETSICCP (1.ª edición): memoria y anejos, planos, pliego y presupuestos. Sustituye a la estructura anterior de tipo tesis.
+- Índice adaptado a un puerto con OWC, pendiente de aprobación por los tutores.
+- Plantillas de progreso y de cuestiones pendientes, y flujos de redacción y auditoría, ajustados a la nueva estructura.
+
 ## 1.3 (2026-12-22)
 
 - Sección «Uso en una conversación normal de Claude»: cómo recuperar y entregar `estado_tfg/` sin acceso a la carpeta del TFG.
