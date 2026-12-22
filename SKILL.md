@@ -93,6 +93,15 @@ El estado vive en la carpeta del TFG del estudiante, en `estado_tfg/`, nunca den
 - Un dato pasa a «confirmado» solo cuando el estudiante lo confirma. Indica la fecha y el origen (guía, tutor, estudio, cálculo).
 - No guardes información sensible ni datos personales innecesarios.
 
+### Uso en una conversación normal de Claude (sin carpeta del TFG)
+
+Fuera de Claude Code no hay acceso a la carpeta del estudiante y los archivos creados no se conservan de forma fiable entre conversaciones.
+
+- Busca `estado_tfg/` entre los archivos adjuntos a la conversación o al proyecto de Claude. Pueden llegar sueltos o en un ZIP. Si no están, pídelos una sola vez y sigue con lo que sí se pueda hacer.
+- Si el estudiante aún no tiene estado, créalo con `scripts/tfg.py init` en una carpeta de trabajo escribible.
+- Al cerrar la sesión, entrega los archivos de estado actualizados completos para descargar y recuerda al estudiante que los guarde y los vuelva a adjuntar, o que sustituya los del proyecto de Claude.
+- Si no se puede ejecutar código, no simules la salida de `scripts/tfg.py`: desarrolla la cadena de cálculo a mano, dilo expresamente y etiquétala `VERIFICACIÓN PENDIENTE`.
+
 ## Flujo de trabajo
 
 ### 1. Recuperar contexto

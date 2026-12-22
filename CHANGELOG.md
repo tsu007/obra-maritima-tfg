@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.3 (2026-12-22)
+
+- Sección «Uso en una conversación normal de Claude»: cómo recuperar y entregar `estado_tfg/` sin acceso a la carpeta del TFG.
+
 ## 1.2 (2026-12-21)
 
 - Sección «Mejora continua»: registro `estado_tfg/mejoras_skill.md` y recordatorio al cerrar cada sesión.
