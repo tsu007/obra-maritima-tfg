@@ -5,7 +5,7 @@
   init <carpeta>                          crea <carpeta>/estado_tfg a partir de las plantillas
   marcadores <ruta>                       cuenta los marcadores pendientes
   referencias <ruta> --registro <archivo> cruza citas [R###] con el registro
-  calc dispersion|hudson|riesgo ...       cálculos de libro con la cadena completa
+  calc dispersion|hudson|losada|riesgo ... cálculos de libro con la cadena completa
 """
 from __future__ import annotations
 
@@ -177,6 +177,15 @@ def masa_hudson(H, KD, rho_r, rho_w, cot):
     return rho_r * H**3 / (KD * delta**3 * cot), delta
 
 
+def masa_losada(H, T, cot, psi, rho_r, rho_w):
+    """Devuelve (M, Sr, R, Ir, L0) con M = ρ_w·R·ψ·H³ y R = Sr/(Sr − 1)³."""
+    sr = rho_r / rho_w
+    R = sr / (sr - 1) ** 3
+    L0 = G * T**2 / (2 * math.pi)
+    Ir = (1 / cot) / math.sqrt(H / L0)
+    return rho_w * R * psi * H**3, sr, R, Ir, L0
+
+
 def prob_excedencia(T, L):
     return 1 - (1 - 1 / T) ** L
 
@@ -219,6 +228,28 @@ def cmd_calc(a) -> int:
         print("Resultado: M = %.0f kg (%.2f t); D_n = (M/ρ_r)^(1/3) = %.3f m" % (M, M / 1000, Dn))
         print("Recuerde: justifique K_D y la altura de ola usada (H_s, H_1/10...) con la fuente citada.")
         _cierre("fórmula de Hudson (cite la edición del Shore Protection Manual u otra fuente que use)")
+    elif a.tipo == "losada":
+        for n in ("H", "T", "cot", "rho_r", "rho_w"):
+            _pos(n, getattr(a, n))
+        if a.rho_r <= a.rho_w:
+            _fail("rho_r debe ser mayor que rho_w")
+        if a.psi is not None:
+            _pos("psi", a.psi)
+        M, sr, R, Ir, L0 = masa_losada(a.H, a.T, a.cot, a.psi or 0.0, a.rho_r, a.rho_w)
+        print("Datos: H = %.3f m; T = %.2f s; cot α = %.2f; ρ_r = %.0f kg/m³; ρ_w = %.0f kg/m³"
+              % (a.H, a.T, a.cot, a.rho_r, a.rho_w))
+        print("Ecuación: M = ρ_w·R·ψ·H³, R = S_r/(S_r − 1)³, S_r = ρ_r/ρ_w; Ir = tan α/√(H/L0), L0 = g·T²/2π")
+        print("Intermedios: S_r = %.4f; R = %.4f; L0 = %.1f m; Ir = %.2f" % (sr, R, L0, Ir))
+        if a.psi is None:
+            print("Resultado: falta ψ. Léalo en el ábaco con Ir = %.2f, el tipo de pieza, cot α y el criterio de avería, "
+                  "y repita con --psi." % Ir)
+        else:
+            l = (M / a.rho_r) ** (1 / 3)
+            print("Sustitución: M = %.0f·%.4f·%.4f·%.3f³" % (a.rho_w, R, a.psi, a.H))
+            print("Resultado: M = %.0f kg (%.2f t); l = (M/ρ_r)^(1/3) = %.3f m; espesor de dos capas e = 2·l = %.2f m"
+                  % (M, M / 1000, l, 2 * l))
+        print("Recuerde: justifique ψ (ábaco, pieza, talud y criterio de avería) y la altura de ola y el periodo usados.")
+        _cierre("función de estabilidad de Losada y Giménez-Curto (cite Losada, 1990, o los apuntes usados)")
     elif a.tipo == "riesgo":
         _pos("L", a.L)
         if (a.T is None) == (a.P is None):
@@ -270,6 +301,13 @@ def main(argv=None) -> int:
     h.add_argument("--rho-r", dest="rho_r", type=float, required=True, help="densidad del material (kg/m³)")
     h.add_argument("--rho-w", dest="rho_w", type=float, required=True, help="densidad del agua (kg/m³)")
     h.add_argument("--cot", type=float, required=True, help="cotangente del talud")
+    lo = cs.add_parser("losada")
+    lo.add_argument("--H", type=float, required=True, help="altura de ola de cálculo (m)")
+    lo.add_argument("--T", type=float, required=True, help="periodo de cálculo (s)")
+    lo.add_argument("--cot", type=float, required=True, help="cotangente del talud")
+    lo.add_argument("--psi", type=float, help="función de estabilidad ψ leída del ábaco; sin ella solo calcula Ir")
+    lo.add_argument("--rho-r", dest="rho_r", type=float, required=True, help="densidad del material (kg/m³)")
+    lo.add_argument("--rho-w", dest="rho_w", type=float, required=True, help="densidad del agua (kg/m³)")
     r = cs.add_parser("riesgo")
     r.add_argument("--L", type=float, required=True, help="vida útil (años)")
     r.add_argument("--T", type=float, help="periodo de retorno (años)")

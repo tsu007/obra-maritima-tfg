@@ -29,7 +29,16 @@ Comprobadas en el listado oficial de Puertos del Estado (consulta 2026-12-21):
 | ROM 1.1-18 | Proyecto de construcción de diques de abrigo | Dimensionado de diques |
 | ROM 3.1-99 | Configuración marítima de los puertos; canales de acceso y áreas de flotación | Bocana, canal de acceso, dársenas |
 
-Otras ROM que pueden aplicar (acciones, oleaje del litoral español, viento, geotecnia, obras de atraque, pavimentos, calidad de aguas): consulta su código y edición en el listado oficial antes de citarlas. `[NORMATIVA PENDIENTE DE VERIFICACIÓN]`
+Localizadas en la web de Puertos del Estado (consulta 2026-12-22):
+
+| Código | Título abreviado | Uso en este TFG |
+|---|---|---|
+| ROM 0.5-05 | Recomendaciones geotécnicas para obras marítimas y portuarias (sustituye a la 0.5-94) | Geotecnia y cimentación |
+| ROM 2.0-11 | Proyecto y ejecución de obras de atraque y amarre | Pantalanes y muelles |
+
+La ROM 0.4-95 (Acciones climáticas II: Viento) es un documento de 1995, aportado por el estudiante. No se ha confirmado su situación actual: el catálogo en inglés de Puertos del Estado la marca como «Not published». `[NORMATIVA PENDIENTE DE VERIFICACIÓN]`
+
+Otras ROM que pueden aplicar (acciones, oleaje del litoral español, pavimentos, calidad de aguas): consulta su código y edición en el listado oficial antes de citarlas. `[NORMATIVA PENDIENTE DE VERIFICACIÓN]`
 
 No cites una ROM concreta sin comprobar su título, edición y aplicabilidad al caso. La serie se ha revisado en distintas fechas y algunas recomendaciones antiguas conviven con versiones nuevas.
 
@@ -95,11 +104,22 @@ Comprueba la normativa aplicable a:
 
 - acciones permanentes y variables;
 - acciones del oleaje;
-- sismo (Cartagena es zona con aceleración sísmica no despreciable: comprueba la norma sismorresistente aplicable y su ámbito);
+- sismo (ver «Norma sismorresistente»);
 - viento;
 - empuje del terreno;
 - empuje hidrostático;
 - combinaciones de acciones.
+
+### Norma sismorresistente
+
+Cartagena es zona con aceleración sísmica no despreciable.
+
+- NCSE-02 (Real Decreto 997/2002, de 27 de septiembre, BOE de 11 de octubre de 2002): parte general y edificación.
+- Existe un proyecto de real decreto para una nueva norma (NCSR) que derogaría la NCSE-02 y la NCSP-07. En la búsqueda del 2026-12-22 no se encontró su publicación en el BOE.
+
+Comprueba en el BOE la situación en la fecha de entrega y justifica qué norma se aplica a una obra marítima. `[NORMATIVA PENDIENTE DE VERIFICACIÓN]`
+
+Fuentes: https://www.boe.es/eli/es/rd/2002/09/27/997 y https://technical-regulation-information-system.ec.europa.eu/es/notification/23656/text/D/ES
 
 ## Marco ambiental
 

@@ -1,5 +1,15 @@
 # Cambios
 
+## 1.5 (2026-12-22)
+
+- Método de Losada y Giménez-Curto y criterios de los apuntes de la UGR para diques en talud y verticales. Nueva orden `calc losada`, probada con un ejercicio de clase.
+- Control de calidad de series de oleaje y precauciones en el ajuste de extremos (años incompletos, límite superior de la GEV, T_z frente a T_p).
+- Viabilidad del recurso undimotriz como paso previo al dimensionado de los OWC.
+- Normativa: ROM 0.5-05 y ROM 2.0-11; situación de la NCSE-02 y del proyecto de norma que la sustituiría.
+- Referencias R008-R010 sobre OWC.
+- Reglas para usar TFG anteriores, apuntes y resultados propios.
+- El índice de `references/estructura_tfg.md` no cambia: está pendiente de la respuesta de los tutores.
+
 ## 1.4 (2026-12-22)
 
 - Estructura del TFG rehecha según la guía de redacción de proyectos de la ETSICCP (1.ª edición): memoria y anejos, planos, pliego y presupuestos. Sustituye a la estructura anterior de tipo tesis.

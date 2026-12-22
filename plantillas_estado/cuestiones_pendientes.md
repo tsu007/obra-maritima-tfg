@@ -15,7 +15,7 @@
 
 9. Fijar el estilo de citación.
 10. Fijar el cero de cotas y su relación con el NMMA.
-11. Identificar las estaciones de oleaje y nivel del mar que se usarán.
+11. Identificar las estaciones de oleaje y nivel del mar que se usarán: código, coordenadas, profundidad y periodo. Conservar los datos originales y el script.
 12. Confirmar si hay un modelo oficial de portada.
 13. Establecer la nomenclatura de figuras, tablas y ecuaciones.
 14. La versión anterior de la skill citaba «IEDMT» como fuente prioritaria. No se ha identificado a qué organismo se refiere. Confirmar o descartar.

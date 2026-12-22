@@ -33,6 +33,7 @@ python3 ~/.claude/skills/obra-maritima-tfg/scripts/tfg.py marcadores .
 python3 ~/.claude/skills/obra-maritima-tfg/scripts/tfg.py referencias . --registro estado_tfg/referencias.md
 python3 ~/.claude/skills/obra-maritima-tfg/scripts/tfg.py calc dispersion --T 8 --h 12
 python3 ~/.claude/skills/obra-maritima-tfg/scripts/tfg.py calc riesgo --L 50 --P 0.1
+python3 ~/.claude/skills/obra-maritima-tfg/scripts/tfg.py calc losada --H 6.4 --T 16 --cot 1.5 --psi 0.06 --rho-r 2350 --rho-w 1025
 ```
 
 ## Estructura

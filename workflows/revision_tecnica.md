@@ -11,6 +11,7 @@
 - ¿Están definidos?
 - ¿Tienen fuente?
 - ¿Son coherentes entre capítulos?
+- Series de oleaje: ¿se ha pasado el control de calidad de `references/metodologia_calculo.md` (años completos, calmas, homogeneidad, T_z o T_p)?
 
 ### Hipótesis
 
@@ -25,6 +26,7 @@
 - ¿Los coeficientes están justificados?
 - ¿El resultado es razonable?
 - ¿Existe verificación independiente?
+- En extremos: ¿se comparan distribuciones y se ha calculado el límite superior de la GEV?
 - ¿Las cotas están referidas al mismo cero?
 - ¿Los coeficientes empíricos tienen fuente y están dentro del rango de ensayos?
 

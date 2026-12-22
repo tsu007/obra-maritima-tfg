@@ -104,6 +104,16 @@ Comprobadas el 2026-12-21 (existencia y datos básicos; falta comprobar la edici
 | R006 | Real Decreto 470/2021, de 29 de junio, por el que se aprueba el Código Estructural. BOE de 10 de agosto de 2021. | https://www.boe.es/eli/es/rd/2021/06/29/470 |
 | R007 | IEC TS 62600-101:2024. Marine energy – Part 101: Wave energy resource assessment and characterization. Ed. 2.0. | Catálogo IEC |
 
+Comprobadas el 2026-12-22 en el propio documento:
+
+| ID | Referencia | Fuente |
+|---|---|---|
+| R008 | Molina-Salas, A., Hatafi, R., Huertas-Fernández, F., Clavero, M., y Moñino, A. (2024). Assessment of heat and entropy balance of an OWC wave energy converter. *Journal of Cleaner Production*, 434, 140316. | https://doi.org/10.1016/j.jclepro.2023.140316 |
+| R009 | Molina-Salas, A., Clavero, M., y Moñino, A. (2025). Energy production and emergy-based sustainability of an off-shore Oscillating Water Column power plant. *Journal of Cleaner Production*, 513, 145639. | https://doi.org/10.1016/j.jclepro.2025.145639 |
+| R010 | Ciappi, L., Cheli, L., Simonetti, I., Bianchini, A., Manfrida, G., y Cappietti, L. (2020). Wave-to-Wire Model of an Oscillating-Water-Column Wave Energy Converter and Its Application to Mediterranean Energy Hot-Spots. *Energies*, 13(21), 5582. | https://doi.org/10.3390/en13215582 |
+
+Los tutores son coautores de R008 y R009. Los datos de producción de R009 corresponden a la costa de Carchuna (Granada) y los de R010 a Toscana y Cerdeña: no los apliques a Cartagena.
+
 Los autores de EurOtop y de las ROM deben tomarse de la portada del documento descargado, no de memoria.
 
 ## Registro de referencias

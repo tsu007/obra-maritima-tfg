@@ -40,6 +40,24 @@ Todo cálculo debe poder reconstruirse. No aceptes un resultado sin conocer dato
 5. Definir el estado de mar de diseño.
 6. Documentar la incertidumbre.
 
+### Control de calidad de una serie (SIMAR o boya)
+
+Comprueba y documenta antes de ajustar nada:
+
+- **Identificación**: código, coordenadas y profundidad del punto, periodo y fecha de descarga. Conserva el archivo original y el script.
+- **Variable de periodo**: si la columna es el periodo medio (T_z o T_m) o el de pico (T_p). Valores agrupados en bandas discretas hacen sospechar que es T_p. No los intercambies.
+- **Homogeneidad**: busca cambios bruscos de comportamiento en alguna fecha. Pueden deberse a un cambio de modelo o de resolución.
+- **Calmas**: con H_s casi nula, el periodo y la dirección pueden carecer de sentido físico. Decide un umbral y justifícalo.
+- **Huecos y años incompletos**: un año parcial no aporta un máximo anual válido.
+
+### Ajuste de extremos
+
+- Máximos anuales: usa solo años completos. Con pocos años, compara con excedencias sobre un umbral (POT).
+- Compara varias distribuciones y da el intervalo de confianza, no solo el valor central.
+- **GEV con límite superior**: con F(x) = exp(−(1 − c·(x − a)/b)^(1/c)) y c > 0, la variable no puede superar a + b/c. Calcula ese límite. Si queda muy cerca del máximo observado, el valor de cálculo apenas crece con el periodo de retorno y puede quedar del lado de la inseguridad. El signo de c depende del programa (SciPy usa este convenio).
+- Comprueba que los parámetros que imprime el programa corresponden a la fórmula que muestra.
+- El resultado es válido en el punto de datos. Hay que propagarlo hasta la obra.
+
 No adoptes un periodo de retorno sin justificarlo según el tipo de obra, su vida útil y las consecuencias de fallo. La ROM 0.0-01 plantea el proyecto en términos de vida útil y probabilidad conjunta de fallo; el periodo de retorno se deriva de ellas:
 
 P = 1 − (1 − 1/T)^L   ⇔   T = 1 / (1 − (1 − P)^(1/L))
@@ -103,7 +121,25 @@ No adoptes una cota por analogía con otra obra sin comprobar las condiciones lo
 El dimensionado puede abordarse mediante formulaciones empíricas o semiempíricas, según el tipo de elemento y las condiciones.
 
 - **Hudson**: M = ρ_r·H³ / (K_D·Δ³·cot α), con Δ = ρ_r/ρ_w − 1. Es sencilla, pero no considera el periodo, la duración del temporal ni la permeabilidad. El valor de K_D y la altura de ola que se introduce (H_s, H_1/10…) dependen de la edición de la fuente; cítala. `scripts/tfg.py calc hudson` aplica la fórmula, no elige K_D.
+- **Losada y Giménez-Curto** (método de los apuntes de diques en talud del departamento de la UGR): W = γ_w·R·ψ·H³, con R = S_r/(S_r − 1)³ y S_r = γ_r/γ_w. La función de estabilidad ψ se lee en ábacos según el tipo de pieza, el talud, el criterio de avería y el número de Iribarren, Ir = tan α/√(H/L0). `scripts/tfg.py calc losada` calcula Ir y, con ψ, la masa; no elige ψ. Hipótesis: rotura sobre el talud y no por fondo, e incidencia normal.
 - **Van der Meer** (escollera): incluye el número de Iribarren, el daño S, el número de olas N y la permeabilidad nocional P; distingue rotura en voluta y en oscilación. Comprueba el rango de ensayos en la fuente original o en la ROM 1.1-18.
+
+### Criterios de los apuntes de la UGR
+
+Son los que se enseñan en la asignatura (apuntes «Diques en Talud» y «Diques verticales»). Cítalos como apuntes, contrástalos con la ROM 1.1-18 y consulta a los tutores si difieren.
+
+| Aspecto | Dique en talud | Dique vertical |
+|---|---|---|
+| Altura de ola en ELU | H_max = 1,6·H_s | H_max = 1,8·H_s |
+| Periodo | T_z | T_z |
+| Rotura por fondo | H/L > 0,14·tanh(k·h) | H/L > 0,11·tanh(k·h) con reflexión total |
+| Mantos secundarios | W_i = W_e/15, hasta llegar al núcleo | – |
+| Espesor del manto | dos veces el lado del cubo equivalente | – |
+| Berma de coronación | A_c ≈ 3/4·H_s; B_c = 2 lados equivalentes | – |
+| Espaldón | Martín, Losada y Medina (1999), solo con olas ya rotas | – |
+| Presiones | – | Goda, o Takahashi si la ola rompe |
+
+El periodo que piden es T_z: no introduzcas T_p sin convertirlo y justificar la conversión.
 
 Variables habituales:
 
@@ -165,6 +201,10 @@ Verifica:
 ### Antecedentes
 
 Existen OWC integrados en diques en servicio que sirven de referencia, como la central de Mutriku (Gipuzkoa), con turbinas Wells en un dique de abrigo. Cita sus datos solo desde publicaciones verificadas. `[REFERENCIA PENDIENTE DE VERIFICACIÓN]`
+
+### Viabilidad del recurso
+
+Antes de dimensionar la cámara o la turbina, evalúa el recurso en el emplazamiento: potencia media, reparto de horas por H_s y periodo, y energía anual esperable. Si predominan los estados de mar poco energéticos, dilo y plantea a los tutores el enfoque (producción, instalación demostrativa u otro). No traslades la producción de otro emplazamiento.
 
 El recurso undimotriz (potencia media anual) se caracteriza con criterios distintos a los del oleaje extremo de diseño. No uses el mismo análisis para ambos.
 

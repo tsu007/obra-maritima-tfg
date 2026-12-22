@@ -42,6 +42,25 @@ class CalcTests(unittest.TestCase):
         self.assertAlmostEqual(M, expected, places=6)
         self.assertAlmostEqual(delta, 2650 / 1025 - 1)
 
+    def test_losada_class_exercise(self):
+        # Ejercicio de clase: Hs = 4 m, Hmax = 6,4 m, Tz = 16 s, cubos 2,35 t/m³ -> R = 1,061, Ir = 5,27, W = 17 t
+        M, sr, R, Ir, L0 = tfg.masa_losada(6.4, 16, 1.5, 0.06, 2350, 1025)
+        self.assertAlmostEqual(R, 1.061, places=3)
+        self.assertAlmostEqual(L0, 400, delta=0.5)
+        self.assertAlmostEqual(Ir, 5.27, places=2)
+        self.assertAlmostEqual(M / 1000, 17.1, places=1)
+
+    def test_losada_without_psi_gives_no_mass(self):
+        args = ["calc", "losada", "--H", "6.4", "--T", "16", "--cot", "1.5", "--rho-r", "2350", "--rho-w", "1025"]
+        code, out = run(*args)
+        self.assertEqual(code, 0)
+        self.assertIn("falta ψ", out)
+        self.assertNotIn("M = 0", out)
+        code, out = run(*args, "--psi", "0.06")
+        self.assertIn("17.11 t", out)
+        self.assertIn("e = 2·l = 3.88 m", out)
+        self.assertIn("VERIFICACIÓN PENDIENTE", out)
+
     def test_riesgo_round_trip(self):
         P = tfg.prob_excedencia(475, 50)
         self.assertAlmostEqual(P, 1 - (1 - 1 / 475) ** 50)
@@ -56,6 +75,7 @@ class CalcTests(unittest.TestCase):
     def test_calc_rejects_bad_input(self):
         for args in (["calc", "dispersion", "--T", "0", "--h", "5"],
                      ["calc", "hudson", "--H", "3", "--KD", "4", "--rho-r", "1000", "--rho-w", "1025", "--cot", "2"],
+                     ["calc", "losada", "--H", "3", "--T", "8", "--cot", "2", "--psi", "0", "--rho-r", "2650", "--rho-w", "1025"],
                      ["calc", "riesgo", "--L", "50"],
                      ["calc", "riesgo", "--L", "50", "--P", "1.5"]):
             with self.assertRaises(SystemExit) as cm, redirect_stdout(io.StringIO()):

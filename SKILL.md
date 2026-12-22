@@ -22,7 +22,9 @@ No la uses para dar por buena una solución de proyecto real. Es una ayuda acad�
 - Tutores: María Clavero Gilabert y Antonio Moñino Ferrando.
 - Idioma: español académico y técnico.
 
-Esta lista es la única fuente de los datos confirmados. Los datos que falten están en `estado_tfg/cuestiones_pendientes.md`. No los completes por inferencia.
+Por confirmar por el estudiante: si «La Cortina» es Cala Cortina (Cartagena).
+
+La lista anterior es la única fuente de los datos confirmados. Los datos que falten están en `estado_tfg/cuestiones_pendientes.md`. No los completes por inferencia.
 
 ## Jerarquía de instrucciones
 
@@ -54,7 +56,14 @@ Si la guía oficial y esta skill entran en conflicto, prevalece la guía oficial
 - No elijas coeficientes empíricos (K_D, daño admisible, permeabilidad nocional, coeficientes de rozamiento, etc.) por tu cuenta: pide la fuente o márcalos como pendientes.
 - No mezcles unidades. Usa el Sistema Internacional y declara las excepciones (nudos, millas náuticas, hectáreas, l/s por m en rebase).
 - No mezcles cotas referidas a distintos ceros (cero del puerto, NMMA) sin conversión explícita.
-- Para operaciones de libro (relación de dispersión, Hudson, riesgo de excedencia), usa `scripts/tfg.py calc`, que imprime la cadena completa. Revisa siempre la aplicabilidad antes de citar el resultado.
+- Para operaciones de libro (relación de dispersión, Hudson, Losada, riesgo de excedencia), usa `scripts/tfg.py calc`, que imprime la cadena completa. Revisa siempre la aplicabilidad antes de citar el resultado.
+
+### Material aportado por el estudiante
+
+- Un TFG anterior sirve como modelo de estructura y nivel de detalle, no como fuente de texto ni de datos. Comprueba en la fuente original cualquier valor, coeficiente o norma que tomes de él.
+- Los apuntes de la asignatura indican el método que se enseña en el departamento. Úsalos como primera opción y cita además la fuente original.
+- Si un resultado propio (figura, ajuste, tabla) presenta anomalías, dilo antes de usarlo.
+- No subas a un repositorio público apuntes, artículos ni trabajos de otras personas.
 
 ### Referencias
 
@@ -106,7 +115,7 @@ Fuera de Claude Code no hay acceso a la carpeta del estudiante y los archivos cr
 
 ### 1. Recuperar contexto
 
-Antes de redactar o revisar, lee los tres archivos de `estado_tfg/` si existen. Resume en dos o tres líneas el estado confirmado. No repitas todo el histórico.
+Antes de redactar o revisar, lee los archivos de `estado_tfg/` si existen. Si la carpeta del TFG tiene un `LEEME.md`, úsalo para localizar el material (guía, apuntes, artículos, datos). Resume en dos o tres líneas el estado confirmado. No repitas todo el histórico.
 
 ### 2. Identificar el modo
 
@@ -169,6 +178,7 @@ El orden general de cálculo es: estado límite y periodo de retorno → nivel d
 | `referencias <ruta> --registro <archivo>` | Cruza las citas `[R001]` del texto con el registro: citas sin registrar, registros sin citar y referencias no verificadas. |
 | `calc dispersion --T --h` | Longitud de onda por teoría lineal. |
 | `calc hudson --H --KD --rho-r --rho-w --cot` | Masa del elemento del manto por Hudson. |
+| `calc losada --H --T --cot --rho-r --rho-w [--psi]` | Número de Iribarren y masa del manto con la función de estabilidad ψ del ábaco (método de los apuntes de la UGR). |
 | `calc riesgo --T --L` o `--P --L` | Probabilidad de excedencia en la vida útil, o periodo de retorno necesario. |
 
 Los resultados de `calc` salen siempre con la etiqueta `VERIFICACIÓN PENDIENTE`: la herramienta no valida los datos ni la aplicabilidad.
