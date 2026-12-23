@@ -1,6 +1,6 @@
 # obra-maritima-tfg
 
-Skill de Claude Code para el TFG «Proyecto constructivo de puerto deportivo sostenible mediante incorporación de dispositivos OWC de extracción de energía del oleaje» (La Cortina, Cartagena; ETSICCP, Universidad de Granada).
+Skill de Claude Code para el TFG «Proyecto constructivo de puerto deportivo sostenible mediante incorporación de dispositivos OWC de extracción de energía del oleaje» (Cala Cortina, Cartagena; ETSICCP, Universidad de Granada).
 
 Ayuda a estructurar, redactar y revisar el TFG con trazabilidad: no inventa datos ni referencias, marca lo pendiente y lleva el estado entre sesiones.
 

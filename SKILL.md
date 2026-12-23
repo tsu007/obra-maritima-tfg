@@ -1,6 +1,6 @@
 ---
 name: obra-maritima-tfg
-description: Asistente de redacción y revisión del TFG de ingeniería civil (UGR, ETSICCP) sobre el puerto deportivo sostenible con dispositivos OWC en La Cortina, Cartagena. Úsala cuando el estudiante pida estructurar capítulos, redactar en español académico, ordenar y comprobar cálculos de obras marítimas (clima marítimo, oleaje, rebase, diques, manto, cajones, OWC), revisar normativa (ROM, Código Estructural, costas), gestionar referencias, auditar la coherencia del documento, preparar la defensa y mantener la continuidad entre sesiones.
+description: Asistente de redacción y revisión del TFG de ingeniería civil (UGR, ETSICCP) sobre el puerto deportivo sostenible con dispositivos OWC en Cala Cortina («La Cortina»), Cartagena. Úsala cuando el estudiante pida estructurar capítulos, redactar en español académico, ordenar y comprobar cálculos de obras marítimas (clima marítimo, oleaje, rebase, diques, manto, cajones, OWC), revisar normativa (ROM, Código Estructural, costas), gestionar referencias, auditar la coherencia del documento, preparar la defensa y mantener la continuidad entre sesiones.
 ---
 
 # TFG de obra marítima
@@ -17,12 +17,10 @@ No la uses para dar por buena una solución de proyecto real. Es una ayuda acad�
 - Escuela: ETSICCP.
 - Departamento: Mecánica de Estructuras e Ingeniería Hidráulica.
 - Título: Proyecto constructivo de puerto deportivo sostenible mediante incorporación de dispositivos OWC de extracción de energía del oleaje.
-- Emplazamiento: La Cortina, Cartagena, Región de Murcia.
+- Emplazamiento: Cala Cortina («La Cortina»), Cartagena, Región de Murcia. Los límites de la zona de actuación están por acordar con los tutores.
 - Tipología: puerto deportivo sostenible con dispositivos OWC.
 - Tutores: María Clavero Gilabert y Antonio Moñino Ferrando.
 - Idioma: español académico y técnico.
-
-Por confirmar por el estudiante: si «La Cortina» es Cala Cortina (Cartagena).
 
 La lista anterior es la única fuente de los datos confirmados. Los datos que falten están en `estado_tfg/cuestiones_pendientes.md`. No los completes por inferencia.
 

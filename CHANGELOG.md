@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.5.1 (2026-12-23)
+
+- Emplazamiento confirmado por el estudiante: Cala Cortina, Cartagena. Se retira la nota que lo daba por pendiente.
+
 ## 1.5 (2026-12-22)
 
 - Método de Losada y Giménez-Curto y criterios de los apuntes de la UGR para diques en talud y verticales. Nueva orden `calc losada`, probada con un ejercicio de clase.
